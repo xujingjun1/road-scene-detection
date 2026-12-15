@@ -7,6 +7,8 @@
 **基线模型**：yolo26s.pt（CAEv2 Backbone） ｜ **训练**：196 epochs，约 11.8 小时（RTX 单卡）
 **分工**：2 人队，本人负责**数据准备、模型训练与鲁棒性评估**
 
+![鲁棒性评估图：5 个模型在 10 种 corruption 下的 mAP50-95 退化幅度，Aug+ 退化最小](docs/images/robustness.svg)
+
 完整训练日志与评估报告：[docs/YOLO26s_Aug+_Report.md](docs/YOLO26s_Aug+_Report.md)
 
 ---

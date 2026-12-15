@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180" font-family="-apple-system,Segoe UI,Microsoft YaHei,PingFang SC,sans-serif">
+<rect width="1800" height="1180" fill="#ffffff"/>
+<text x="900" y="80" font-size="52" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="900" dy="0">YOLO26s-Aug+ 鲁棒性评估（核心结果）</tspan></text>
+<text x="900" y="140" font-size="30" fill="#57606a" text-anchor="middle"><tspan x="900" dy="0">验证集 3,511 张 · 10 种 Corruption（旋转/缩小/翻转/模糊/噪声）· mAP50-95</tspan></text>
+<text x="970" y="245" font-size="30" fill="#57606a" text-anchor="middle" font-weight="bold"><tspan x="970" dy="0">退化幅度 |Δ mAP50-95|（越短越稳）</tspan></text>
+<line x1="520" y1="270" x2="520" y2="868" stroke="#d0d7de" stroke-width="2"/>
+<text x="520.0" y="910" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="520.0" dy="0">0.0</tspan></text>
+<line x1="700" y1="270" x2="700" y2="868" stroke="#d0d7de" stroke-width="2"/>
+<text x="700.0" y="910" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="700.0" dy="0">0.1</tspan></text>
+<line x1="880" y1="270" x2="880" y2="868" stroke="#d0d7de" stroke-width="2"/>
+<text x="880.0" y="910" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="880.0" dy="0">0.2</tspan></text>
+<line x1="1060" y1="270" x2="1060" y2="868" stroke="#d0d7de" stroke-width="2"/>
+<text x="1060.0" y="910" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="1060.0" dy="0">0.3</tspan></text>
+<line x1="1240" y1="270" x2="1240" y2="868" stroke="#d0d7de" stroke-width="2"/>
+<text x="1240.0" y="910" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="1240.0" dy="0">0.4</tspan></text>
+<line x1="1420" y1="270" x2="1420" y2="868" stroke="#d0d7de" stroke-width="2"/>
+<text x="1420.0" y="910" font-size="26" fill="#57606a" text-anchor="middle"><tspan x="1420.0" dy="0">0.5</tspan></text>
+<text x="500" y="339" font-size="32" fill="#0969da" text-anchor="end" font-weight="bold"><tspan x="500" dy="0">Aug+（本方案）</tspan></text>
+<rect x="520" y="285" width="739.4399999999999" height="86" rx="18" fill="#0969da" stroke="#0969da" stroke-width="2"/>
+<text x="1277.44" y="339" font-size="32" fill="#0969da" text-anchor="start" font-weight="bold"><tspan x="1277.44" dy="0">-0.4108</tspan></text>
+<text x="500" y="463" font-size="32" fill="#1f2328" text-anchor="end"><tspan x="500" dy="0">CA + EMA + WIoU</tspan></text>
+<rect x="520" y="409" width="783.5400000000001" height="86" rx="18" fill="#afb8c1" stroke="#afb8c1" stroke-width="2"/>
+<text x="1321.54" y="463" font-size="32" fill="#57606a" text-anchor="start"><tspan x="1321.54" dy="0">-0.4353</tspan></text>
+<text x="500" y="587" font-size="32" fill="#1f2328" text-anchor="end"><tspan x="500" dy="0">CA + WIoU</tspan></text>
+<rect x="520" y="533" width="789.3" height="86" rx="18" fill="#afb8c1" stroke="#afb8c1" stroke-width="2"/>
+<text x="1327.3" y="587" font-size="32" fill="#57606a" text-anchor="start"><tspan x="1327.3" dy="0">-0.4385</tspan></text>
+<text x="500" y="711" font-size="32" fill="#1f2328" text-anchor="end"><tspan x="500" dy="0">YOLO26s-Aug</tspan></text>
+<rect x="520" y="657" width="794.16" height="86" rx="18" fill="#afb8c1" stroke="#afb8c1" stroke-width="2"/>
+<text x="1332.1599999999999" y="711" font-size="32" fill="#57606a" text-anchor="start"><tspan x="1332.1599999999999" dy="0">-0.4412</tspan></text>
+<text x="500" y="835" font-size="32" fill="#1f2328" text-anchor="end"><tspan x="500" dy="0">CA + EMA</tspan></text>
+<rect x="520" y="781" width="796.86" height="86" rx="18" fill="#afb8c1" stroke="#afb8c1" stroke-width="2"/>
+<text x="1334.8600000000001" y="835" font-size="32" fill="#57606a" text-anchor="start"><tspan x="1334.8600000000001" dy="0">-0.4427</tspan></text>
+<rect x="180" y="995" width="1440" height="160" rx="18" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+<text x="900" y="1063" font-size="36" fill="#1f2328" text-anchor="middle" font-weight="bold"><tspan x="900" dy="0">模糊 / 噪声几乎无退化：Blur k3 仅 -0.0155 · Noise σ=15 仅 -0.0296</tspan></text>
+<text x="900" y="1120" font-size="30" fill="#57606a" text-anchor="middle"><tspan x="900" dy="0">零结构改动 · 零额外参数 · 推理速度不变（为 K210 KPU 部署预留）</tspan></text>
+</svg>
